@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instructors – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+    
+    <section class="campus-banner" aria-label="Calaca City Global College campus banner">
+      <img src="campus-banner.png"Experience the Power of Education — Calaca City Global College" />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html">Overview</a
+      ><a href="admin-students.html">Students</a
+      ><a href="admin-instructor.html" class="on">Instructors</a
+      ><a href="admin-programs.html">Programs</a
+      ><a href="admin-courses.html">Courses</a
+      ><a href="admin-enrollments.html">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>Instructors</h1>
+      <p class="sub">
+        Instructor details. An instructor can handle many enrollment records.
+      </p>
+      <div class="caps">
+        <span class="cap add">Add</span><span class="cap view">View</span
+        ><span class="cap upd">Update</span><span class="cap del">Delete</span
+        ><span class="cap srch">Search</span><span class="cap sort">Sort</span>
+      </div>
+      <section class="card" id="manage">
+        <h2 class="ttl">Instructors management → Reports</h2>
+        <form class="tool" onsubmit="return false;">
+          <div>
+            <input
+              type="search"
+              placeholder="Search name or email"
+              aria-label="Search"
+            /><select aria-label="Filter">
+              <option>All instructors</option></select
+            ><button type="button" class="btn add">Submit</button>
+          </div>
+          <div>
+            <select aria-label="Sort">
+              <option>Sort by name</option>
+              <option>Sort by newest</option>
+            </select>
+            <a class="btn add" href="#add">+ Add instructor</a>
+          </div>
+        </form>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Instructor name</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+<tr><td>1</td><td>Prof. Juan Dela Cruz</td><td>jdelacruz@ccgc.edu.ph</td><td>9172894987</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>2</td><td>Prof. Maria Santos</td><td>msantos@ccgc.edu.ph</td><td>9173824287</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>3</td><td>Prof. Pedro Reyes</td><td>preyes@ccgc.edu.ph</td><td>9837761299</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>4</td><td>Prof. Zibai Gusion</td><td>zgusion@ccgc.edu.ph</td><td>9237739234</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>5</td><td>Prof. Ana Lopez</td><td>alopez@ccgc.edu.ph</td><td>9236788934</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>6</td><td>Prof. Carlo Ong</td><td>cong@ccgc.edu.ph</td><td>9889634718</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>7</td><td>Prof. Sofia Ramos</td><td>sramos@ccgc.edu.ph</td><td>9351234510</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>8</td><td>Prof. Neil Tamuz</td><td>ntamuz@ccgc.edu.ph</td><td>9986674076</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>9</td><td>Prof. Argus Sorsogon</td><td>asorsogon@ccgc.edu.ph</td><td>9928876655</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>10</td><td>Prof. Sander Urich Permann</td><td>supermann@ccgc.edu.ph</td><td>9745567234</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>11</td><td>Prof. Jelly Jolly</td><td>jjolly@ccgc.edu.ph</td><td>9234457654</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>12</td><td>Prof. Kiko Comatozze</td><td>kcomatozze@ccgc.edu.ph</td><td>9098520666</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>13</td><td>Prof. Holy Bee</td><td>hbee@ccgc.edu.ph</td><td>9870091129</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>14</td><td>Prof. Xander Endless</td><td>xendless@ccgc.edu.ph</td><td>91234567891</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>15</td><td>Prof. Jelly Leo</td><td>jleo@ccgc.edu.ph</td><td>9987654321</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>16</td><td>Prof. Sebastyan Baxa</td><td>sbaxa@ccgc.edu.ph</td><td>9889943456</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>17</td><td>Prof. Benjamin Praybit</td><td>bpraybit@ccgc.edu.ph</td><td>9887563456</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>18</td><td>Prof. Shuntah Klous</td><td>sklous@ccgc.edu.ph</td><td>93458765543</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>19</td><td>Prof. Ruby Ann Manghowla</td><td>ramanghowla@ccgc.edu.ph</td><td>9998875643</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>20</td><td>Prof. Kakarot Vegita Gomez</td><td>kvgomez@ccgc.edu.ph</td><td>998</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>21</td><td>Prof. Layla May Tinga</td><td>lmtinga@ccgc.edu.ph</td><td>93451435678</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>22</td><td>Prof. Ian Indigo Git</td><td>iigit@ccgc.edu.ph</td><td>9871231432</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>23</td><td>Prof. Justin Case</td><td>jcase@ccgc.edu.ph</td><td>91435678345</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>24</td><td>Prof. Zalzala Koh</td><td>zkoh@ccgc.edu.ph</td><td>9889873456</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>25</td><td>Prof. Dina Might</td><td>dmight@ccgc.edu.ph</td><td>9224456987</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>26</td><td>Prof. Bene Dict</td><td>bdict@ccgc.edu.ph</td><td>9986574568</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>27</td><td>Prof. Anita Basa</td><td>abasa@ccgc.edu.ph</td><td>9756987743</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>28</td><td>Prof. Bay Agustin Otot</td><td>baotot@ccgc.edu.ph</td><td>9143567765</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>29</td><td>Prof. Richard Ian Zal</td><td>rizal@ccgc.edu.ph</td><td>9676453876</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>30</td><td>Prof. Denniel Irbing Gong</td><td>digong@ccgc.edu.ph</td><td>9871231432</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+</tbody>
+          </table>
+        </div>
+        <div class="foot">
+          <span>Showing 30 of 30 records</span
+          ><span>Click a column heading to sort</span>
+        </div>
+      </section>
+      <section class="card" id="add">
+        <h2 class="ttl">Instructors management → Add or update instructor</h2>
+        <form class="form" onsubmit="return false;">
+          <div class="frow">
+            <label>Instructor Name</label>
+            <div><input type="text" /><small>Required</small></div>
+          </div>
+          <div class="frow">
+            <label>Email Address</label>
+            <div><input type="email" /><small>Unique</small></div>
+          </div>
+          <div class="frow">
+            <label>Contact Number</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="btns c">
+            <button type="button" class="btn add">Submit</button
+            ><button type="reset" class="btn ghost">Clear</button
+            ><a class="btn upd" href="#manage">Back to manage instructors</a>
+          </div>
+        </form>
+        <p class="note">The Instructor ID is generated automatically.</p>
+      </section>
+      <input
+        type="checkbox"
+        id="del"
+        class="tog"
+        aria-label="Show delete confirmation"
+      />
+      <div class="modal">
+        <div class="box">
+          <h3>Delete this record?</h3>
+          <p>
+            This runs a DELETE on the selected row. Records still used by other
+            tables (for example a student with enrollments) are protected by the
+            database.
+          </p>
+          <div class="btns">
+            <label for="del" class="btn del">Delete record</label
+            ><label for="del" class="btn ghost">Cancel</label>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overview – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+
+    <section
+      class="campus-banner"
+      aria-label="Calaca City Global College campus banner"
+    >
+      <img
+        src="campus-banner.png"
+        alt="Experience the Power of Education — Calaca City Global College"
+      />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html" class="on">Overview</a
+      ><a href="admin-students.html">Students</a
+      ><a href="admin-instructor.html">Instructors</a
+      ><a href="admin-programs.html">Programs</a
+      ><a href="admin-courses.html">Courses</a
+      ><a href="admin-enrollments.html">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>What you can do with the database</h1>
+      <p class="sub">
+        Manage every record from this screen instead of typing SQL. Each action
+        maps to a real statement on the database.
+      </p>
+      <div class="grid">
+        <div class="act add">
+          <h3>Add</h3>
+          <p>
+            Create a new student, instructor, program, course, enrollment or
+            attendance record.
+          </p>
+          <code>INSERT INTO Student (...) VALUES (...)</code>
+        </div>
+        <div class="act view">
+          <h3>View</h3>
+          <p>
+            Open a Reports table for any record, including linked details like a
+            student's program.
+          </p>
+          <code>SELECT ... FROM Enrollment JOIN Student ...</code>
+        </div>
+        <div class="act upd">
+          <h3>Update</h3>
+          <p>
+            Fix a contact number, change an enrollment status, or record a
+            grade.
+          </p>
+          <code>UPDATE Enrollment SET grade = 92 WHERE Enrollment_ID = 1</code>
+        </div>
+        <div class="act del">
+          <h3>Delete</h3>
+          <p>
+            Remove a record you no longer need. Records used by other tables are
+            protected.
+          </p>
+          <code>DELETE FROM Attendance WHERE Attendance_ID = 4</code>
+        </div>
+        <div class="act srch">
+          <h3>Search</h3>
+          <p>Find a student by ID, name or email, or a course by its code.</p>
+          <code>WHERE last_name LIKE '%Lucero%'</code>
+        </div>
+        <div class="act sort">
+          <h3>Sort</h3>
+          <p>Order records by last name, date, status or units.</p>
+          <code>ORDER BY last_name ASC</code>
+        </div>
+      </div>
+      <h2 class="ttl gap">Open a table</h2>
+      <div class="tiles">
+        <a class="tile" href="admin-students.html"
+          ><b>30</b><span>Students</span></a
+        ><a class="tile" href="admin-instructor.html"
+          ><b>30</b><span>Instructors</span></a
+        ><a class="tile" href="admin-programs.html"
+          ><b>30</b><span>Programs</span></a
+        ><a class="tile" href="admin-courses.html"
+          ><b>30</b><span>Courses</span></a
+        ><a class="tile" href="admin-enrollments.html"
+          ><b>30</b><span>Enrollments</span></a
+        ><a class="tile" href="admin-attendance.html"
+          ><b>30</b><span>Attendance</span></a
+        >
+      </div>
+      <h2 class="ttl gap">Rules the system enforces for you</h2>
+      <div class="card pad">
+        <ul class="rules">
+          <li>Every record gets its own unique ID.</li>
+          <li>A student must belong to one program.</li>
+          <li>Student and instructor emails cannot repeat.</li>
+          <li>Program codes cannot repeat.</li>
+          <li>Course units must be greater than 0.</li>
+          <li>
+            An enrollment needs one student, one instructor and one course.
+          </li>
+          <li>
+            The same student cannot take the same course twice in one school
+            year and semester.
+          </li>
+          <li>Enrollment status is Enrolled, Dropped or Completed.</li>
+          <li>Grades must be between 0 and 100.</li>
+          <li>Attendance status is Present, Absent, Late or Excused.</li>
+          <li>Only one attendance record per enrollment per date.</li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enrollments – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+
+    <section
+      class="campus-banner"
+      aria-label="Calaca City Global College campus banner"
+    >
+      <img
+        src="campus-banner.png"
+        alt="Experience the Power of Education — Calaca City Global College"
+      />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html">Overview</a
+      ><a href="admin-students.html">Students</a
+      ><a href="admin-instructor.html">Instructors</a
+      ><a href="admin-programs.html">Programs</a
+      ><a href="admin-courses.html">Courses</a
+      ><a href="admin-enrollments.html" class="on">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>Enrollments</h1>
+      <p class="sub">
+        Links one student, one course and one instructor for a school year and
+        semester. Status, grade and remarks are kept here.
+      </p>
+      <div class="caps">
+        <span class="cap add">Add</span><span class="cap view">View</span
+        ><span class="cap upd">Update</span><span class="cap del">Delete</span
+        ><span class="cap srch">Search</span><span class="cap sort">Sort</span>
+      </div>
+      <section class="card" id="manage">
+        <h2 class="ttl">Enrollments management → Reports</h2>
+        <form class="tool" onsubmit="return false;">
+          <div>
+            <input
+              type="search"
+              placeholder="Search student, section or course"
+              aria-label="Search"
+            /><select aria-label="Filter">
+              <option>All statuses</option>
+              <option>Enrolled</option>
+              <option>Dropped</option>
+              <option>Completed</option></select
+            ><button type="button" class="btn add">Submit</button>
+          </div>
+          <div>
+            <select aria-label="Sort">
+              <option>Sort by section</option>
+              <option>Sort by school year</option>
+              <option>Sort by grade</option>
+            </select>
+            <a class="btn add" href="#add">+ Add enrollment</a>
+          </div>
+        </form>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Student</th>
+                <th>Course</th>
+                <th>Instructor</th>
+                <th>Section</th>
+                <th>School year</th>
+                <th>Semester</th>
+                <th>Status</th>
+                <th>Grade</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>2026-021 Dela Cruz</td>
+                <td>IT101</td>
+                <td>Prof. Juan Dela Cruz</td>
+                <td>BSIT 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>2026-022 Lucero</td>
+                <td>CS101</td>
+                <td>Prof. Maria Santos</td>
+                <td>BSCS 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>2026-023 Reyes</td>
+                <td>IS101</td>
+                <td>Prof. Pedro Reyes</td>
+                <td>BSIS 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>2026-024 Ramos</td>
+                <td>CPE101</td>
+                <td>Prof. Zibai Gusion</td>
+                <td>BSCpE 1-B</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>2026-025 Santos</td>
+                <td>BA101</td>
+                <td>Prof. Ana Lopez</td>
+                <td>BSBA 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>2026-026 Garcia</td>
+                <td>ACC101</td>
+                <td>Prof. Carlo Ong</td>
+                <td>BSA 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>2026-027 Torres</td>
+                <td>AIS101</td>
+                <td>Prof. Sofia Ramos</td>
+                <td>BSAIS 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>2026-028 Villanueva</td>
+                <td>ENT101</td>
+                <td>Prof. Neil Tamuz</td>
+                <td>BSENT 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>2026-029 Flores</td>
+                <td>HM101</td>
+                <td>Prof. Argus Sorsogon</td>
+                <td>BSHM 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>2026-030 Manalo</td>
+                <td>TM101</td>
+                <td>Prof. Sander Urich Permann</td>
+                <td>BSTM 1-A</td>
+                <td>2025-2026</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Enrolled</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>2025-011 Castillo</td>
+                <td>PUBAD101</td>
+                <td>Prof. Jelly Jolly</td>
+                <td>BPA 2-A</td>
+                <td>2023-2024</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>95.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td>2025-012 Ocampo</td>
+                <td>PSY101</td>
+                <td>Prof. Kiko Comatozze</td>
+                <td>BSPsy 2-A</td>
+                <td>2023-2024</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>98.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td>2025-013 Bautista</td>
+                <td>NUR101</td>
+                <td>Prof. Holy Bee</td>
+                <td>BSN 2-A</td>
+                <td>2023-2024</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>85.00</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>2025-014 Navarro</td>
+                <td>CRIM101</td>
+                <td>Prof. Xander Endless</td>
+                <td>BSCrim 2-A</td>
+                <td>2023-2024</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>82.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td>2025-015 Pascual</td>
+                <td>CE101</td>
+                <td>Prof. Jelly Leo</td>
+                <td>BSCE 2-A</td>
+                <td>2023-2024</td>
+                <td>1st Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>90.00</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>2025-016 Valdez</td>
+                <td>EE101</td>
+                <td>Prof. Sebastyan Baxa</td>
+                <td>BSEE 2-A</td>
+                <td>2023-2024</td>
+                <td>2nd Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>98.00</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td>2025-017 Salazar</td>
+                <td>ME101</td>
+                <td>Prof. Benjamin Praybit</td>
+                <td>BSME 2-A</td>
+                <td>2023-2024</td>
+                <td>2nd Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>88.00</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>2025-018 Domingo</td>
+                <td>IE101</td>
+                <td>Prof. Shuntah Klous</td>
+                <td>BSIE 2-A</td>
+                <td>2023-2024</td>
+                <td>2nd Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>91.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>19</td>
+                <td>2025-019 Estrada</td>
+                <td>AE101</td>
+                <td>Prof. Ruby Ann Manghowla</td>
+                <td>BSAE 2-A</td>
+                <td>2023-2024</td>
+                <td>2nd Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>78.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>20</td>
+                <td>2025-020 Alcantara</td>
+                <td>ARCH101</td>
+                <td>Prof. Kakarot Vegita Gomez</td>
+                <td>BSArch 2-A</td>
+                <td>2023-2024</td>
+                <td>2nd Semester</td>
+                <td><span class="pill ok">Completed</span></td>
+                <td>72.50</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>21</td>
+                <td>2023-001 Javier</td>
+                <td>BIO101</td>
+                <td>Prof. Layla May Tinga</td>
+                <td>BSBio 4-A</td>
+                <td>2024-2025</td>
+                <td>1st Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>22</td>
+                <td>2023-002 Aquino</td>
+                <td>MATH101</td>
+                <td>Prof. Ian Indigo Git</td>
+                <td>BSMath 4-A</td>
+                <td>2024-2025</td>
+                <td>1st Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>23</td>
+                <td>2023-003 Rivera</td>
+                <td>SW101</td>
+                <td>Prof. Justin Case</td>
+                <td>BSSW 4-A</td>
+                <td>2024-2025</td>
+                <td>1st Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>24</td>
+                <td>2023-004 Morales</td>
+                <td>PHARM101</td>
+                <td>Prof. Zalzala Koh</td>
+                <td>BSPharm 4-A</td>
+                <td>2024-2025</td>
+                <td>1st Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>25</td>
+                <td>2023-005 Aguilar</td>
+                <td>EDUC101</td>
+                <td>Prof. Dina Might</td>
+                <td>BEEd 4-A</td>
+                <td>2024-2025</td>
+                <td>1st Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>26</td>
+                <td>2023-006 Velasco</td>
+                <td>ENG101</td>
+                <td>Prof. Bene Dict</td>
+                <td>BSEd-ENG 4-A</td>
+                <td>2024-2025</td>
+                <td>2nd Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>27</td>
+                <td>2023-007 Yap</td>
+                <td>MATH102</td>
+                <td>Prof. Anita Basa</td>
+                <td>BSEd-MATH 4-A</td>
+                <td>2024-2025</td>
+                <td>2nd Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>28</td>
+                <td>2023-008 Marquez</td>
+                <td>PE101</td>
+                <td>Prof. Bay Agustin Otot</td>
+                <td>BSPEd 4-A</td>
+                <td>2024-2025</td>
+                <td>2nd Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>29</td>
+                <td>2023-009 Fajardo</td>
+                <td>COMM101</td>
+                <td>Prof. Richard Ian Zal</td>
+                <td>ABComm 4-A</td>
+                <td>2024-2025</td>
+                <td>2nd Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>30</td>
+                <td>2023-010 Gatdula</td>
+                <td>POLSCI101</td>
+                <td>Prof. Denniel Irbing Gong</td>
+                <td>BAPolSci 4-A</td>
+                <td>2024-2025</td>
+                <td>2nd Semester</td>
+                <td><span class="pill bad">Dropped</span></td>
+                <td>–</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="foot">
+          <span>Showing 30 of 30 records</span
+          ><span>Click a column heading to sort</span>
+        </div>
+      </section>
+      <section class="card" id="add">
+        <h2 class="ttl">Enrollments management → Add or update enrollment</h2>
+        <form class="form" onsubmit="return false;">
+          <div class="frow">
+            <label>Student</label>
+            <div>
+              <select>
+                <option>2026-021 – Dela Cruz, Mark</option>
+                <option>2026-022 – Lucero, John Smith</option></select
+              ><small>Required</small>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Course</label>
+            <div>
+              <select>
+                <option>IT101 – Introduction to Information Technology</option>
+                <option>CS101 – Algorithms and Complexity</option></select
+              ><small>Required</small>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Instructor</label>
+            <div>
+              <select>
+                <option>Prof. Juan Dela Cruz</option>
+                <option>Prof. Maria Santos</option></select
+              ><small>Required</small>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Section Name</label>
+            <div><input type="text" /><small>e.g. BSIT 1-A</small></div>
+          </div>
+          <div class="frow">
+            <label>School Year</label>
+            <div><input type="text" /><small>e.g. 2025-2026</small></div>
+          </div>
+          <div class="frow">
+            <label>Semester</label>
+            <div>
+              <select>
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+              </select>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Year Level</label>
+            <div>
+              <select>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+              </select>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Status</label>
+            <div>
+              <select>
+                <option>Enrolled</option>
+                <option>Dropped</option>
+                <option>Completed</option>
+              </select>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Grade</label>
+            <div><input type="number" /><small>0 to 100</small></div>
+          </div>
+          <div class="frow">
+            <label>Remarks</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="btns c">
+            <button type="button" class="btn add">Submit</button
+            ><button type="reset" class="btn ghost">Clear</button
+            ><a class="btn upd" href="#manage">Back to manage enrollments</a>
+          </div>
+        </form>
+        <p class="note">
+          A student cannot enroll in the same course twice in the same school
+          year and semester.
+        </p>
+      </section>
+      <input
+        type="checkbox"
+        id="del"
+        class="tog"
+        aria-label="Show delete confirmation"
+      />
+      <div class="modal">
+        <div class="box">
+          <h3>Delete this record?</h3>
+          <p>
+            This runs a DELETE on the selected row. Records still used by other
+            tables (for example a student with enrollments) are protected by the
+            database.
+          </p>
+          <div class="btns">
+            <label for="del" class="btn del">Delete record</label
+            ><label for="del" class="btn ghost">Cancel</label>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

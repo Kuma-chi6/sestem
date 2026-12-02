@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Students – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+
+    <section
+      class="campus-banner"
+      aria-label="Calaca City Global College campus banner"
+    >
+      <img
+        src="campus-banner.png"
+        alt="Experience the Power of Education — Calaca City Global College"
+      />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html">Overview</a
+      ><a href="admin-students.html" class="on">Students</a
+      ><a href="admin-instructor.html">Instructors</a
+      ><a href="admin-programs.html">Programs</a
+      ><a href="admin-courses.html">Courses</a
+      ><a href="admin-enrollments.html">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>Students</h1>
+      <p class="sub">
+        Personal information of every student. Each student belongs to one
+        program.
+      </p>
+      <div class="caps">
+        <span class="cap add">Add</span><span class="cap view">View</span
+        ><span class="cap upd">Update</span><span class="cap del">Delete</span
+        ><span class="cap srch">Search</span><span class="cap sort">Sort</span>
+      </div>
+      <section class="card" id="manage">
+        <h2 class="ttl">Students management → Reports</h2>
+        <form class="tool" onsubmit="return false;">
+          <div>
+            <input
+              type="search"
+              placeholder="Search ID, name or email"
+              aria-label="Search"
+            /><select aria-label="Filter">
+              <option>All programs</option>
+              <option>BSIT</option>
+              <option>BSCS</option>
+              <option>BSIS</option>
+              <option>BSCpE</option>
+              <option>BSBA</option></select
+            ><button type="button" class="btn add">Submit</button>
+          </div>
+          <div>
+            <select aria-label="Sort">
+              <option>Sort by last name</option>
+              <option>Sort by student ID</option>
+              <option>Sort by birth date</option>
+            </select>
+            <a class="btn add" href="#add">+ Add student</a>
+          </div>
+        </form>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>Student ID</th>
+                <th>Last name</th>
+                <th>First name</th>
+                <th>Middle name</th>
+                <th>Program</th>
+                <th>Birth date</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2026-021</td>
+                <td>Dela Cruz</td>
+                <td>Mark</td>
+                <td>Santos</td>
+                <td>BSIT</td>
+                <td>2006-03-11</td>
+                <td>msdelacruz@ccgc.edu.ph</td>
+                <td>9934561827</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-022</td>
+                <td>Lucero</td>
+                <td>John Smith</td>
+                <td>Marquez</td>
+                <td>BSCS</td>
+                <td>2007-04-01</td>
+                <td>jslucero@ccgc.edu.ph</td>
+                <td>9056345518</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-023</td>
+                <td>Reyes</td>
+                <td>Anna</td>
+                <td>–</td>
+                <td>BSIS</td>
+                <td>2006-04-16</td>
+                <td>areyes@ccgc.edu.ph</td>
+                <td>9972359987</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-024</td>
+                <td>Ramos</td>
+                <td>Carlo</td>
+                <td>Ani</td>
+                <td>BSCpE</td>
+                <td>2003-06-17</td>
+                <td>cramos@ccgc.edu.ph</td>
+                <td>9765341432</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-025</td>
+                <td>Santos</td>
+                <td>Juan Carlo</td>
+                <td>–</td>
+                <td>BSBA</td>
+                <td>2001-07-25</td>
+                <td>jcsantos@ccgc.edu.ph</td>
+                <td>9234123345</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-026</td>
+                <td>Garcia</td>
+                <td>Bianca</td>
+                <td>Cruz</td>
+                <td>BSA</td>
+                <td>2007-01-01</td>
+                <td>bgarcia@ccgc.edu.ph</td>
+                <td>9876654321</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-027</td>
+                <td>Torres</td>
+                <td>Sofia</td>
+                <td>Marquez</td>
+                <td>BSAIS</td>
+                <td>2008-04-12</td>
+                <td>storres@ccgc.edu.ph</td>
+                <td>9982341432</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-028</td>
+                <td>Villanueva</td>
+                <td>Maria Nicole</td>
+                <td>Pascual</td>
+                <td>BSENT</td>
+                <td>2007-12-25</td>
+                <td>mnvillanueva@ccgc.edu.ph</td>
+                <td>9922299292</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-029</td>
+                <td>Flores</td>
+                <td>Angela</td>
+                <td>–</td>
+                <td>BSHM</td>
+                <td>2001-04-12</td>
+                <td>aflores@ccgc.edu.ph</td>
+                <td>9876555563</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2026-030</td>
+                <td>Manalo</td>
+                <td>Gabriel</td>
+                <td>Legaspi</td>
+                <td>BSTM</td>
+                <td>2003-12-11</td>
+                <td>gmanalo@ccgc.edu.ph</td>
+                <td>9123456789</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-011</td>
+                <td>Castillo</td>
+                <td>Joshua</td>
+                <td>–</td>
+                <td>BPA</td>
+                <td>2006-03-12</td>
+                <td>jcastillo@ccgc.edu.ph</td>
+                <td>9987654321</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-012</td>
+                <td>Ocampo</td>
+                <td>Vincent</td>
+                <td>–</td>
+                <td>BSPsy</td>
+                <td>2006-03-17</td>
+                <td>vocampo@ccgc.edu.ph</td>
+                <td>9981234567</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-013</td>
+                <td>Bautista</td>
+                <td>Kristine</td>
+                <td>Ocampo</td>
+                <td>BSN</td>
+                <td>2007-03-11</td>
+                <td>kbautista@ccgc.edu.ph</td>
+                <td>9129873456</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-014</td>
+                <td>Navarro</td>
+                <td>Daniel</td>
+                <td>Santos</td>
+                <td>BSCrim</td>
+                <td>2007-03-12</td>
+                <td>dnavarro@ccgc.edu.ph</td>
+                <td>9654321789</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-015</td>
+                <td>Pascual</td>
+                <td>Trisha</td>
+                <td>–</td>
+                <td>BSCE</td>
+                <td>2003-01-19</td>
+                <td>tpascual@ccgc.edu.ph</td>
+                <td>9987123456</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-016</td>
+                <td>Valdez</td>
+                <td>Isabel</td>
+                <td>Domingo</td>
+                <td>BSEE</td>
+                <td>2004-10-11</td>
+                <td>ivaldez@ccgc.edu.ph</td>
+                <td>9945672938</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-017</td>
+                <td>Salazar</td>
+                <td>Camille</td>
+                <td>Franco</td>
+                <td>BSME</td>
+                <td>2003-06-06</td>
+                <td>csalazar@ccgc.edu.ph</td>
+                <td>9825452716</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-018</td>
+                <td>Domingo</td>
+                <td>Mary Grace</td>
+                <td>Cabrera</td>
+                <td>BSIE</td>
+                <td>2004-12-31</td>
+                <td>mgdomingo@ccgc.edu.ph</td>
+                <td>9712349615</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-019</td>
+                <td>Estrada</td>
+                <td>Adrian</td>
+                <td>Soriano</td>
+                <td>BSAE</td>
+                <td>2003-08-21</td>
+                <td>aestrada@ccgc.edu.ph</td>
+                <td>9601237594</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2025-020</td>
+                <td>Alcantara</td>
+                <td>Joaquin</td>
+                <td>Morales</td>
+                <td>BSArch</td>
+                <td>2002-09-27</td>
+                <td>jalcantara@ccgc.edu.ph</td>
+                <td>9256783049</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-001</td>
+                <td>Javier</td>
+                <td>Nathan</td>
+                <td>–</td>
+                <td>BSBio</td>
+                <td>2007-12-25</td>
+                <td>njavier@ccgc.edu.ph</td>
+                <td>9324121543</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-002</td>
+                <td>Aquino</td>
+                <td>Joshua</td>
+                <td>Mercado</td>
+                <td>BSMath</td>
+                <td>2007-11-01</td>
+                <td>jaquino@ccgc.edu.ph</td>
+                <td>9765466767</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-003</td>
+                <td>Rivera</td>
+                <td>Hannah</td>
+                <td>–</td>
+                <td>BSSW</td>
+                <td>2007-03-21</td>
+                <td>hrivera@ccgc.edu.ph</td>
+                <td>9189871435</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-004</td>
+                <td>Morales</td>
+                <td>Christian</td>
+                <td>–</td>
+                <td>BSPharm</td>
+                <td>2006-01-11</td>
+                <td>cmorales@ccgc.edu.ph</td>
+                <td>9656762121</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-005</td>
+                <td>Aguilar</td>
+                <td>Renz</td>
+                <td>Castro</td>
+                <td>BEEd</td>
+                <td>2004-02-11</td>
+                <td>raguilar@ccgc.edu.ph</td>
+                <td>9871236762</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-006</td>
+                <td>Velasco</td>
+                <td>Harvey</td>
+                <td>–</td>
+                <td>BSEd-ENG</td>
+                <td>2002-01-12</td>
+                <td>hvelasco@ccgc.edu.ph</td>
+                <td>9876521453</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-007</td>
+                <td>Yap</td>
+                <td>Denise</td>
+                <td>Villar</td>
+                <td>BSEd-MATH</td>
+                <td>2002-01-19</td>
+                <td>dyap@ccgc.edu.ph</td>
+                <td>9979961440</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-008</td>
+                <td>Marquez</td>
+                <td>Noemi Lyn</td>
+                <td>Ilagan</td>
+                <td>BSPEd</td>
+                <td>2008-02-14</td>
+                <td>nlmarquez@ccgc.edu.ph</td>
+                <td>9973574076</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-009</td>
+                <td>Fajardo</td>
+                <td>Nico</td>
+                <td>Estacio</td>
+                <td>ABComm</td>
+                <td>2004-12-26</td>
+                <td>nfajardo@ccgc.edu.ph</td>
+                <td>9087791443</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2023-010</td>
+                <td>Gatdula</td>
+                <td>Zean</td>
+                <td>Asuncion</td>
+                <td>BAPolSci</td>
+                <td>2007-12-31</td>
+                <td>zgatdula@ccgc.edu.ph</td>
+                <td>9091268334</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="foot">
+          <span>Showing 30 of 30 records</span
+          ><span>Click a column heading to sort</span>
+        </div>
+      </section>
+      <section class="card" id="add">
+        <h2 class="ttl">Students management → Add or update student</h2>
+        <form class="form" onsubmit="return false;">
+          <div class="frow">
+            <label>Student ID</label>
+            <div>
+              <input type="text" /><small
+                >Required and unique, e.g. 2026-031</small
+              >
+            </div>
+          </div>
+          <div class="frow">
+            <label>Program</label>
+            <div>
+              <select>
+                <option>BSIT – Information Technology</option>
+                <option>BSCS – Computer Science</option>
+                <option>BSIS – Information Systems</option></select
+              ><small>Required</small>
+            </div>
+          </div>
+          <div class="frow">
+            <label>Last Name</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="frow">
+            <label>First Name</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="frow">
+            <label>Middle Name</label>
+            <div><input type="text" /><small>Optional</small></div>
+          </div>
+          <div class="frow">
+            <label>Birth Date</label>
+            <div><input type="date" /></div>
+          </div>
+          <div class="frow">
+            <label>Address</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="frow">
+            <label>Email Address</label>
+            <div><input type="email" /><small>Unique</small></div>
+          </div>
+          <div class="frow">
+            <label>Contact Number</label>
+            <div><input type="text" /></div>
+          </div>
+          <div class="btns c">
+            <button type="button" class="btn add">Submit</button
+            ><button type="reset" class="btn ghost">Clear</button
+            ><a class="btn upd" href="#manage">Back to manage students</a>
+          </div>
+        </form>
+      </section>
+      <input
+        type="checkbox"
+        id="del"
+        class="tog"
+        aria-label="Show delete confirmation"
+      />
+      <div class="modal">
+        <div class="box">
+          <h3>Delete this record?</h3>
+          <p>
+            This runs a DELETE on the selected row. Records still used by other
+            tables (for example a student with enrollments) are protected by the
+            database.
+          </p>
+          <div class="btns">
+            <label for="del" class="btn del">Delete record</label
+            ><label for="del" class="btn ghost">Cancel</label>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

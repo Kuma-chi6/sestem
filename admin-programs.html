@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Programs – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+
+    <section
+      class="campus-banner"
+      aria-label="Calaca City Global College campus banner"
+    >
+      <img
+        src="campus-banner.png"
+        alt="Experience the Power of Education — Calaca City Global College"
+      />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html">Overview</a
+      ><a href="admin-students.html">Students</a
+      ><a href="admin-instructor.html">Instructors</a
+      ><a href="admin-programs.html" class="on">Programs</a
+      ><a href="admin-courses.html">Courses</a
+      ><a href="admin-enrollments.html">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>Programs</h1>
+      <p class="sub">
+        Degree programs offered. A program can have many students.
+      </p>
+      <div class="caps">
+        <span class="cap add">Add</span><span class="cap view">View</span
+        ><span class="cap upd">Update</span><span class="cap del">Delete</span
+        ><span class="cap srch">Search</span><span class="cap sort">Sort</span>
+      </div>
+      <section class="card" id="manage">
+        <h2 class="ttl">Programs management → Reports</h2>
+        <form class="tool" onsubmit="return false;">
+          <div>
+            <input
+              type="search"
+              placeholder="Search program name or code"
+              aria-label="Search"
+            /><select aria-label="Filter">
+              <option>All programs</option></select
+            ><button type="button" class="btn add">Submit</button>
+          </div>
+          <div>
+            <select aria-label="Sort">
+              <option>Sort by code</option>
+              <option>Sort by name</option>
+            </select>
+            <a class="btn add" href="#add">+ Add program</a>
+          </div>
+        </form>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Program code</th>
+                <th>Program name</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>BSIT</td>
+                <td>Bachelor of Science in Information Technology</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>BSCS</td>
+                <td>Bachelor of Science in Computer Science</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>BSIS</td>
+                <td>Bachelor of Science in Information Systems</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>BSCpE</td>
+                <td>Bachelor of Science in Computer Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>BSBA</td>
+                <td>Bachelor of Science in Business Administration</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>BSA</td>
+                <td>Bachelor of Science in Accountancy</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>BSAIS</td>
+                <td>Bachelor of Science in Accounting Information System</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>BSENT</td>
+                <td>Bachelor of Science in Entrepreneurship</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>BSHM</td>
+                <td>Bachelor of Science in Hospitality Management</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>BSTM</td>
+                <td>Bachelor of Science in Tourism Management</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>BPA</td>
+                <td>Bachelor of Public Administration</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td>BSPsy</td>
+                <td>Bachelor of Science in Psychology</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td>BSN</td>
+                <td>Bachelor of Science in Nursing</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>BSCrim</td>
+                <td>Bachelor of Science in Criminology</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td>BSCE</td>
+                <td>Bachelor of Science in Civil Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>BSEE</td>
+                <td>Bachelor of Science in Electrical Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td>BSME</td>
+                <td>Bachelor of Science in Mechanical Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>BSIE</td>
+                <td>Bachelor of Science in Industrial Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>19</td>
+                <td>BSAE</td>
+                <td>Bachelor of Science in Aerospace Engineering</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>20</td>
+                <td>BSArch</td>
+                <td>Bachelor of Science in Architecture</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>21</td>
+                <td>BSBio</td>
+                <td>Bachelor of Science in Biology</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>22</td>
+                <td>BSMath</td>
+                <td>Bachelor of Science in Mathematics</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>23</td>
+                <td>BSSW</td>
+                <td>Bachelor of Science in Social Work</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>24</td>
+                <td>BSPharm</td>
+                <td>Bachelor of Science in Pharmacy</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>25</td>
+                <td>BEEd</td>
+                <td>Bachelor of Elementary Education</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>26</td>
+                <td>BSEd-ENG</td>
+                <td>Bachelor of Secondary Education major in English</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>27</td>
+                <td>BSEd-MATH</td>
+                <td>Bachelor of Secondary Education major in Mathematics</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>28</td>
+                <td>BSPEd</td>
+                <td>Bachelor of Physical Education</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>29</td>
+                <td>ABComm</td>
+                <td>Bachelor of Arts in Communication</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+              <tr>
+                <td>30</td>
+                <td>BAPolSci</td>
+                <td>Bachelor of Arts in Political Science</td>
+                <td class="acts">
+                  <a class="btn upd sm" href="#add">Edit</a
+                  ><label for="del" class="btn del sm">Delete</label>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="foot">
+          <span>Showing 30 of 30 records</span
+          ><span>Click a column heading to sort</span>
+        </div>
+      </section>
+      <section class="card" id="add">
+        <h2 class="ttl">Programs management → Add or update program</h2>
+        <form class="form" onsubmit="return false;">
+          <div class="frow">
+            <label>Program Name</label>
+            <div><input type="text" /><small>Required</small></div>
+          </div>
+          <div class="frow">
+            <label>Program Code</label>
+            <div>
+              <input type="text" /><small>Required and unique, e.g. BSIT</small>
+            </div>
+          </div>
+          <div class="btns c">
+            <button type="button" class="btn add">Submit</button
+            ><button type="reset" class="btn ghost">Clear</button
+            ><a class="btn upd" href="#manage">Back to manage programs</a>
+          </div>
+        </form>
+      </section>
+      <input
+        type="checkbox"
+        id="del"
+        class="tog"
+        aria-label="Show delete confirmation"
+      />
+      <div class="modal">
+        <div class="box">
+          <h3>Delete this record?</h3>
+          <p>
+            This runs a DELETE on the selected row. Records still used by other
+            tables (for example a student with enrollments) are protected by the
+            database.
+          </p>
+          <div class="btns">
+            <label for="del" class="btn del">Delete record</label
+            ><label for="del" class="btn ghost">Cancel</label>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

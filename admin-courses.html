@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Courses – Student Record Keeping</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span>Calaca City Global College · Office of the Registrar</span
+      ><span>Administrator · <a href="../Log-In/LOGIN.html">Log out</a></span>
+    </header>
+    
+    <section class="campus-banner" aria-label="Calaca City Global College campus banner">
+      <img src="campus-banner.png"Experience the Power of Education — Calaca City Global College" />
+    </section>
+    <section class="brand-row" aria-label="Student Record System identity">
+      <img src="ccgc-logo.jpg" alt="Calaca City Global College logo" />
+      <div class="brand-copy">
+        <small>Calaca City Global College</small>
+        <strong>Student Record Keeping</strong>
+        <span>Office of the Registrar · Administrator</span>
+      </div>
+    </section>
+    <nav class="tabs">
+      <a href="admin-overview.html">Overview</a
+      ><a href="admin-students.html">Students</a
+      ><a href="admin-instructor.html">Instructors</a
+      ><a href="admin-programs.html">Programs</a
+      ><a href="admin-courses.html" class="on">Courses</a
+      ><a href="admin-enrollments.html">Enrollments</a
+      ><a href="admin-attendance.html">Attendance</a>
+    </nav>
+    <main>
+      <p class="kicker">Calaca City Global College</p>
+      <h1>Courses</h1>
+      <p class="sub">Subjects students can enroll in, with their units.</p>
+      <div class="caps">
+        <span class="cap add">Add</span><span class="cap view">View</span
+        ><span class="cap upd">Update</span><span class="cap del">Delete</span
+        ><span class="cap srch">Search</span><span class="cap sort">Sort</span>
+      </div>
+      <section class="card" id="manage">
+        <h2 class="ttl">Courses management → Reports</h2>
+        <form class="tool" onsubmit="return false;">
+          <div>
+            <input
+              type="search"
+              placeholder="Search course name or code"
+              aria-label="Search"
+            /><select aria-label="Filter">
+              <option>All courses</option>
+              <option>3 units</option></select
+            ><button type="button" class="btn add">Submit</button>
+          </div>
+          <div>
+            <select aria-label="Sort">
+              <option>Sort by code</option>
+              <option>Sort by name</option>
+              <option>Sort by units</option>
+            </select>
+            <a class="btn add" href="#add">+ Add course</a>
+          </div>
+        </form>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Course code</th>
+                <th>Course name</th>
+                <th>Units</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+<tr><td>1</td><td>IT101</td><td>Introduction to Information Technology</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>2</td><td>CS101</td><td>Algorithms and Complexity</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>3</td><td>IS101</td><td>Fundamentals of Information Systems</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>4</td><td>CPE101</td><td>Logic Circuits and Design</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>5</td><td>BA101</td><td>Principles of Management</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>6</td><td>ACC101</td><td>Financial Accounting and Reporting</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>7</td><td>AIS101</td><td>Accounting Information Systems</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>8</td><td>ENT101</td><td>Entrepreneural Mind</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>9</td><td>HM101</td><td>Introduction to Hospitality Management</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>10</td><td>TM101</td><td>Tourism Planning and Development</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>11</td><td>PUBAD101</td><td>Principles of Public Administration</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>12</td><td>PSY101</td><td>General Psychology</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>13</td><td>NUR101</td><td>Fundamental of Nursing Practice</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>14</td><td>CRIM101</td><td>Introduction to Criminology</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>15</td><td>CE101</td><td>Statics of Rigid Bodies</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>16</td><td>EE101</td><td>Basic Electrical Circuits</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>17</td><td>ME101</td><td>Engineering Thermodynamics</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>18</td><td>IE101</td><td>Work Study and Methods Engineering</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>19</td><td>AE101</td><td>Introduction to Aerospace Engineering</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>20</td><td>ARCH101</td><td>Architectural Design 1</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>21</td><td>BIO101</td><td>General Biology</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>22</td><td>MATH101</td><td>Calculus 1</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>23</td><td>SW101</td><td>Introduction to Social Work</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>24</td><td>PHARM101</td><td>Pharmaceutical Chemistry</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>25</td><td>EDUC101</td><td>Child and Adoloscent Development</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>26</td><td>ENG101</td><td>Introduction to Linguistics</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>27</td><td>MATH102</td><td>Modern Geometry</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>28</td><td>PE101</td><td>Physical Fitness and Welness</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>29</td><td>COMM101</td><td>Introduction to Mass Communication</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+<tr><td>30</td><td>POLSCI101</td><td>Introduction to Political Science</td><td>3</td><td class="acts"><a class="btn upd sm" href="#add">Edit</a><label for="del" class="btn del sm">Delete</label></td></tr>
+</tbody>
+          </table>
+        </div>
+        <div class="foot">
+          <span>Showing 30 of 30 records</span
+          ><span>Click a column heading to sort</span>
+        </div>
+      </section>
+      <section class="card" id="add">
+        <h2 class="ttl">Courses management → Add or update course</h2>
+        <form class="form" onsubmit="return false;">
+          <div class="frow">
+            <label>Course Name</label>
+            <div><input type="text" /><small>Required</small></div>
+          </div>
+          <div class="frow">
+            <label>Course Code</label>
+            <div><input type="text" /><small>Required, e.g. IT101</small></div>
+          </div>
+          <div class="frow">
+            <label>Units</label>
+            <div>
+              <input type="number" /><small>Must be greater than 0</small>
+            </div>
+          </div>
+          <div class="btns c">
+            <button type="button" class="btn add">Submit</button
+            ><button type="reset" class="btn ghost">Clear</button
+            ><a class="btn upd" href="#manage">Back to manage courses</a>
+          </div>
+        </form>
+      </section>
+      <input
+        type="checkbox"
+        id="del"
+        class="tog"
+        aria-label="Show delete confirmation"
+      />
+      <div class="modal">
+        <div class="box">
+          <h3>Delete this record?</h3>
+          <p>
+            This runs a DELETE on the selected row. Records still used by other
+            tables (for example a student with enrollments) are protected by the
+            database.
+          </p>
+          <div class="btns">
+            <label for="del" class="btn del">Delete record</label
+            ><label for="del" class="btn ghost">Cancel</label>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
